@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subagent-First Orchestration"
+  short_description: "Coordinate work through installed subagents first"
+  default_prompt: "Use $subagent-first-orchestration to break this request into parallel workstreams and prefer installed custom subagents before doing the work manually."

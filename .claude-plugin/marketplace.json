@@ -14,6 +14,30 @@
       "version": "1.0.0",
       "category": "finance",
       "skills": ["./skills/kartu-kredit-id"]
+    },
+    {
+      "name": "asd-ste100",
+      "source": "./",
+      "description": "Answer in ASD-STE100 Simplified Technical English: short sentences, no filler, one meaning per word. The 'explain in ASD-STE100' concise-answer mode.",
+      "version": "1.0.0",
+      "category": "writing",
+      "skills": ["./skills/asd-ste100"]
+    },
+    {
+      "name": "humanize-doc",
+      "source": "./",
+      "description": "Polish English technical documentation to remove AI-sounding writing while preserving every fact and all technical content, numbers, and code.",
+      "version": "1.0.0",
+      "category": "writing",
+      "skills": ["./skills/humanize-doc"]
+    },
+    {
+      "name": "subagent-first-orchestration",
+      "source": "./",
+      "description": "Decompose multi-part requests into parallel workstreams and delegate to the right installed subagents, with optional manager-worker coordination.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "skills": ["./skills/subagent-first-orchestration"]
     }
   ]
 }
